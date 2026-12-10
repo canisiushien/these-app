@@ -1,0 +1,36 @@
+/* You can add global styles to this file, and also import other style files */
+@import "../node_modules/primeng/resources/primeng.min.css";
+@import "../node_modules/primeflex/primeflex.scss";
+@import "../node_modules/primeicons/primeicons.css";
+@import "../node_modules/prismjs/themes/prism-coy.css";
+@import "assets/demo/flags/flags.css";
+@import "assets/demo/documentation.scss";
+@import "../node_modules/primeng/resources/themes/lara-light-blue/theme.css"; // thème PrimeNG
+@import "assets/layout/css/layout-bluegrey.css"; // layout spécifique au template utilisé
+@import "assets/theme/theme-bluegrey-teal.css";
+@import "assets/layout/css/layout-amber.css";
+
+.landing-body .landing-wrapper .landing-header {
+    height: 40px;
+}
+
+/* Augmenter la largeur des toasts */
+p-toast .p-toast-message {
+    max-width: 1000px;
+    /* ou plus */
+    white-space: pre-wrap;
+    /* pour retour à la ligne sur les longs textes */
+    word-break: break-word;
+}
+
+/* taille police et padding */
+p-toast .p-toast-message .p-toast-message-content {
+    font-size: 1rem;
+    padding: 1rem;
+}
+
+.footer-logo-backoffice {
+    min-height: 100px;
+    min-width: 95px;
+    vertical-align: middle;
+}
