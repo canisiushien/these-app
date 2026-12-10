@@ -4,7 +4,7 @@ require("@nomicfoundation/hardhat-toolbox");
 //la limite de gas par transaction introduite avec l'hardfork Osaka (EIP-7825) : le plafond est de 16 777 216 (2²⁴) gas par transaction. Hardhat 3 (et les versions récentes de Hardhat 2)
 module.exports = {
   solidity: {
-    version: "0.8.34", //0.8.28 supprote par hardhat 2 contrairement a 0.8.34 qui n'est reconnu qu'avec hardhat3
+    version: "0.8.28", //Si 0.8.34 est warning, 0.8.28 supporte par hardhat 2 contrairement a 0.8.34 qui n'est reconnu qu'avec hardhat3
     settings: {
       optimizer: {
         enabled: true,
